@@ -16411,6 +16411,7 @@
                <placeName>Kaposvár</placeName>
                <placeName type="alternative-name">Kaposvár</placeName>
                <placeName type="legacy-name">Kaposvár</placeName>
+               <placeName type="legacy-name-merge">Kaposvár</placeName>
                <desc type="entity_type">Hauptort einer Verwaltungseinheit 1. Ordnung</desc>
                <desc type="entity_type_id">1415</desc>
                <desc type="entity_type_geonames">P.PPLA</desc>
@@ -16424,7 +16425,9 @@
                </location>
                <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/44548/</idno>
                <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/19091/</idno>
+               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/102649/</idno>
                <idno type="URL" subtype="geonames">https://sws.geonames.org/3050616/</idno>
+               <idno type="URL" subtype="gnd">https://d-nb.info/gnd/4262919-6</idno>
                <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q184998</idno>
                <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Kaposv%C3%A1r</idno>
                <idno type="URL" subtype="schnitzler-interviews">https://schnitzler-interviews.acdh.oeaw.ac.at/pmb44548.html</idno>
@@ -29565,6 +29568,7 @@
                <placeName type="alternative-name">Gorizia</placeName>
                <placeName type="legacy-name-merge">gefallen bei Görz</placeName>
                <placeName type="legacy-name-merge">Gorizia</placeName>
+               <placeName type="ort_fruherer-name">Görz</placeName>
                <desc type="entity_type">Hauptort einer Verwaltungseinheit 2. Ordnung</desc>
                <desc type="entity_type_id">1134</desc>
                <desc type="entity_type_geonames">P.PPLA2</desc>
@@ -29583,11 +29587,15 @@
                <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/64480/</idno>
                <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/22768/</idno>
                <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/49127/</idno>
+               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/96318/</idno>
                <idno type="URL" subtype="geonames">https://sws.geonames.org/3175986/</idno>
                <idno type="URL" subtype="legalkraus">https://www.kraus.wienbibliothek.at/legalkraus/pmb64480.html</idno>
+               <idno type="URL" subtype="gnd">https://d-nb.info/gnd/4071921-2</idno>
                <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb64480.html</idno>
+               <idno type="URL" subtype="semantickraus">https://sk.acdh.oeaw.ac.at/fa_place00002677</idno>
                <listBibl>
                   <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
+                  <bibl type="collections" n="77">Karl Kraus: SemanticKraus</bibl>
                   <bibl type="collections" n="13">No WikiData-ID found</bibl>
                </listBibl>
                <note type="image">
@@ -42652,8 +42660,8 @@
                <idno type="URL" subtype="geonames">https://sws.geonames.org/3152136/</idno>
                <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb90903.html</idno>
                <idno type="URL" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb90903.html</idno>
+               <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q34771</idno>
                <listBibl>
-                  <bibl type="collections" n="13">No WikiData-ID found</bibl>
                   <bibl type="collections" n="43">Wiener Schnitzler – Schnitzlers Wien</bibl>
                </listBibl>
             </place>
@@ -56109,6 +56117,10 @@
             </place>
             <place xml:id="pmb92148">
                <placeName>Arbiensgate</placeName>
+               <desc type="entity_type">Straße</desc>
+               <desc type="entity_type_id">26</desc>
+               <desc type="entity_type_geonames">R.ST</desc>
+               <desc type="entity_type_wikidata">Q79007</desc>
                <location type="coords">
                   <geo>59,914954 10,727258</geo>
                </location>
@@ -56511,6 +56523,10 @@
             </place>
             <place xml:id="pmb92173">
                <placeName>Bognergasse</placeName>
+               <desc type="entity_type">Straße</desc>
+               <desc type="entity_type_id">26</desc>
+               <desc type="entity_type_geonames">R.ST</desc>
+               <desc type="entity_type_wikidata">Q79007</desc>
                <location type="coords">
                   <geo>48,210246 16,368165</geo>
                </location>
@@ -56599,6 +56615,10 @@
             </place>
             <place xml:id="pmb92178">
                <placeName>Bräuningsattel</placeName>
+               <desc type="entity_type">Bergrücken</desc>
+               <desc type="entity_type_id">4129</desc>
+               <desc type="entity_type_geonames">T.RDGE</desc>
+               <desc type="entity_type_wikidata">Q740445</desc>
                <location type="coords">
                   <geo>47,668862 13,794191</geo>
                </location>
@@ -56988,6 +57008,10 @@
             </place>
             <place xml:id="pmb92206">
                <placeName>Doblhoffpark</placeName>
+               <desc type="entity_type">Park</desc>
+               <desc type="entity_type_id">19</desc>
+               <desc type="entity_type_geonames">L.PRK</desc>
+               <desc type="entity_type_wikidata">Q22698</desc>
                <location type="coords">
                   <geo>48,008204 16,225261</geo>
                </location>
@@ -57073,7 +57097,11 @@
                <note type="references">None</note>
             </place>
             <place xml:id="pmb92211">
-               <placeName>Domplatz</placeName>
+               <placeName>Piazza del Duomo [Milano]</placeName>
+               <desc type="entity_type">Platz</desc>
+               <desc type="entity_type_id">21</desc>
+               <desc type="entity_type_geonames">S.SQR</desc>
+               <desc type="entity_type_wikidata">Q174782</desc>
                <location type="coords">
                   <geo>45,463734 9,19083</geo>
                </location>
@@ -57118,6 +57146,10 @@
             </place>
             <place xml:id="pmb92214">
                <placeName>Donaulände</placeName>
+               <desc type="entity_type">Straße</desc>
+               <desc type="entity_type_id">26</desc>
+               <desc type="entity_type_geonames">R.ST</desc>
+               <desc type="entity_type_wikidata">Q79007</desc>
                <location type="coords">
                   <geo>48,269204 16,362836</geo>
                </location>
@@ -58048,8 +58080,12 @@
             <place xml:id="pmb92268">
                <placeName>Hainbuch</placeName>
                <placeName type="legacy-name-merge">Hainbuch</placeName>
+               <desc type="entity_type">Ortschaft</desc>
+               <desc type="entity_type_id">1412</desc>
+               <desc type="entity_type_geonames">P.PPL</desc>
+               <desc type="entity_type_wikidata">Q486972</desc>
                <location type="coords">
-                  <geo>48,281272 16,172067</geo>
+                  <geo>48,28089 16,17392</geo>
                </location>
                <location type="located_in_place">
                   <placeName ref="pmb1003">Niederösterreich</placeName>
@@ -58390,6 +58426,9 @@
             </place>
             <place xml:id="pmb92289">
                <placeName>Hochstrahlbrunnen</placeName>
+               <desc type="entity_type">Brunnen</desc>
+               <desc type="entity_type_id">4359</desc>
+               <desc type="entity_type_wikidata">Q483453</desc>
                <location type="coords">
                   <geo>48,198389 16,376</geo>
                </location>
@@ -58747,6 +58786,10 @@
             </place>
             <place xml:id="pmb92303">
                <placeName>Innschlucht</placeName>
+               <desc type="entity_type">Schlucht</desc>
+               <desc type="entity_type_id">4386</desc>
+               <desc type="entity_type_geonames">T.GRGE</desc>
+               <desc type="entity_type_wikidata">Q3699460</desc>
                <location type="coords">
                   <geo>46,506997 9,860075</geo>
                </location>
@@ -59249,6 +59292,10 @@
             </place>
             <place xml:id="pmb92332">
                <placeName>Kellerleitenweg</placeName>
+               <desc type="entity_type">Wanderweg</desc>
+               <desc type="entity_type_id">39</desc>
+               <desc type="entity_type_geonames">R.TRL</desc>
+               <desc type="entity_type_wikidata">Q628179</desc>
                <location type="coords">
                   <geo>47,511208 11,077492</geo>
                </location>
@@ -59644,7 +59691,11 @@
                </note>
             </place>
             <place xml:id="pmb92353">
-               <placeName>Kurhauspark</placeName>
+               <placeName>Kurhauspark [Reichenau an der Rax]</placeName>
+               <desc type="entity_type">Park</desc>
+               <desc type="entity_type_id">19</desc>
+               <desc type="entity_type_geonames">L.PRK</desc>
+               <desc type="entity_type_wikidata">Q22698</desc>
                <location type="coords">
                   <geo>47,696629 15,843363</geo>
                </location>
@@ -60134,6 +60185,10 @@
             </place>
             <place xml:id="pmb92386">
                <placeName>Marienplatz</placeName>
+               <desc type="entity_type">Platz</desc>
+               <desc type="entity_type_id">21</desc>
+               <desc type="entity_type_geonames">S.SQR</desc>
+               <desc type="entity_type_wikidata">Q174782</desc>
                <location type="coords">
                   <geo>48,137423 11,575178</geo>
                </location>
@@ -61012,6 +61067,10 @@
             </place>
             <place xml:id="pmb92442">
                <placeName>Petersberg</placeName>
+               <desc type="entity_type">Hügel</desc>
+               <desc type="entity_type_id">1729</desc>
+               <desc type="entity_type_geonames">T.HLL</desc>
+               <desc type="entity_type_wikidata">Q54050</desc>
                <location type="coords">
                   <geo>46,951858 14,40158</geo>
                </location>
@@ -61181,6 +61240,10 @@
             </place>
             <place xml:id="pmb92453">
                <placeName>Portland Street</placeName>
+               <desc type="entity_type">Straße</desc>
+               <desc type="entity_type_id">26</desc>
+               <desc type="entity_type_geonames">R.ST</desc>
+               <desc type="entity_type_wikidata">Q79007</desc>
                <location type="coords">
                   <geo>51,486256 -0,089572</geo>
                </location>
@@ -61332,6 +61395,10 @@
             </place>
             <place xml:id="pmb92464">
                <placeName>Probst-Ubald-Weg</placeName>
+               <desc type="entity_type">Straße</desc>
+               <desc type="entity_type_id">26</desc>
+               <desc type="entity_type_geonames">R.ST</desc>
+               <desc type="entity_type_wikidata">Q79007</desc>
                <location type="coords">
                   <geo>48,28228 16,333907</geo>
                </location>
@@ -61502,6 +61569,10 @@
             </place>
             <place xml:id="pmb92474">
                <placeName>Rappersbichl</placeName>
+               <desc type="entity_type">Ortschaft</desc>
+               <desc type="entity_type_id">1412</desc>
+               <desc type="entity_type_geonames">P.PPL</desc>
+               <desc type="entity_type_wikidata">Q486972</desc>
                <location type="coords">
                   <geo>46,532636 11,439133</geo>
                </location>
@@ -62286,6 +62357,10 @@
             </place>
             <place xml:id="pmb92521">
                <placeName>Schottentor</placeName>
+               <desc type="entity_type">Platz</desc>
+               <desc type="entity_type_id">21</desc>
+               <desc type="entity_type_geonames">S.SQR</desc>
+               <desc type="entity_type_wikidata">Q174782</desc>
                <location type="coords">
                   <geo>48,213964 16,362489</geo>
                </location>
@@ -63595,6 +63670,10 @@
             </place>
             <place xml:id="pmb92599">
                <placeName>Wenzelsplatz</placeName>
+               <desc type="entity_type">Platz</desc>
+               <desc type="entity_type_id">21</desc>
+               <desc type="entity_type_geonames">S.SQR</desc>
+               <desc type="entity_type_wikidata">Q174782</desc>
                <location type="coords">
                   <geo>50,081801 14,426889</geo>
                </location>
@@ -63718,6 +63797,10 @@
             </place>
             <place xml:id="pmb92603">
                <placeName>Wiednertheater</placeName>
+               <desc type="entity_type">Theater</desc>
+               <desc type="entity_type_id">4</desc>
+               <desc type="entity_type_geonames">S.THTR</desc>
+               <desc type="entity_type_wikidata">Q24354</desc>
                <location type="coords">
                   <geo>48,199478 16,364351</geo>
                </location>
